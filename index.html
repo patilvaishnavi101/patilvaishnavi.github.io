@@ -336,10 +336,11 @@ footer{text-align:center;padding:24px;font-family:var(--mono);font-size:12px;col
     </div>
 
     <div class="kpi-grid">
-      <div class="kpi"><div class="kpi-lbl">time theft cut</div><div class="kpi-val" data-target="65" data-suffix="%">0%</div><div class="kpi-sub">▲ NFC dashboard</div></div>
-      <div class="kpi"><div class="kpi-lbl">infra cost avoided</div><div class="kpi-val" data-target="2" data-prefix="$" data-suffix="M">$0M</div><div class="kpi-sub">▲ Teradata compression</div></div>
-      <div class="kpi"><div class="kpi-lbl">manual effort cut</div><div class="kpi-val" data-target="80" data-suffix="%">0%</div><div class="kpi-sub">▲ QBR automation</div></div>
+      <div class="kpi"><div class="kpi-lbl">Time theft lowered</div><div class="kpi-val" data-target="65" data-suffix="%">0%</div><div class="kpi-sub">▲ NFC dashboard</div></div>
+      <div class="kpi"><div class="kpi-lbl">Infra cost saved</div><div class="kpi-val" data-target="2" data-prefix="$" data-suffix="M">$0M</div><div class="kpi-sub">▲ Teradata compression</div></div>
+      <div class="kpi"><div class="kpi-lbl">Manual effort reduced</div><div class="kpi-val" data-target="80" data-suffix="%">0%</div><div class="kpi-sub">▲ QBR automation</div></div>
       <div class="kpi"><div class="kpi-lbl">PDF tagging accuracy</div><div class="kpi-val" data-target="90" data-suffix="%+">0%+</div><div class="kpi-sub">▲ Bedrock pipeline</div></div>
+      <div class="kpi"><div class="kpi-lbl">System alerts reduced</div><div class="kpi-val" data-target="50" data-suffix="%">0%</div><div class="kpi-sub">▲ over 2 yrs · Discover</div></div>
     </div>
 
     <div style="display:grid;grid-template-columns:1fr 2fr;gap:12px;padding:0 20px 20px;">
@@ -443,10 +444,10 @@ new Chart(document.getElementById('donutChart'),{
 new Chart(document.getElementById('hbarChart'),{
   type:'bar',
   data:{
-    labels:['QBR reporting','Form processing','Migration','System alerts'],
+    labels:['QBR reporting','Form processing','Migration'],
     datasets:[
-      {label:'before',data:[10,8,6,5],backgroundColor:'rgba(48,54,61,0.9)',borderRadius:3,borderSkipped:false},
-      {label:'after',data:[2,1,1,2.5],backgroundColor:'rgba(63,185,80,0.7)',borderRadius:3,borderSkipped:false}
+      {label:'before',data:[10,8,6],backgroundColor:'rgba(48,54,61,0.9)',borderRadius:3,borderSkipped:false},
+      {label:'after',data:[2,1,0.5],backgroundColor:'rgba(63,185,80,0.7)',borderRadius:3,borderSkipped:false}
     ]
   },
   options:{responsive:true,maintainAspectRatio:false,indexAxis:'y',
